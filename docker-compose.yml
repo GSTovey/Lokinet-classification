@@ -1,0 +1,8 @@
+services:
+  awyz-2-lokinet:
+    image: awyz-2-lokinet:latest
+    container_name: awyz-2-lokinet
+    working_dir: /app
+    command: ["tail", "-f", "/dev/null"]
+    stdin_open: true
+    tty: true

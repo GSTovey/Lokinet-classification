@@ -1,0 +1,36 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw packet captures, kept local only
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+data/lokinet_pcap/
+data/normal_pcap/
+data/pcap/
+
+# Generated runtime output
+code/output/temp/
+code/output/cache/
+data/csv/
+
+# Large local archives and images
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

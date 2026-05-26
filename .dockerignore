@@ -1,0 +1,15 @@
+**/__pycache__/
+**/*.pyc
+.git/
+
+**/*.pcap
+**/*.pcapng
+data/lokinet_pcap/
+data/normal_pcap/
+data/pcap/
+data/csv/
+
+code/output/temp/
+code/output/cache/
+code/feature_extraction/cicflowmeter/.venv/
+*.tar
